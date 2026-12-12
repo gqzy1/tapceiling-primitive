@@ -1,0 +1,64 @@
+{
+  "owner": "0x41c2f53F96681054f417477b71F01Cd439E5102f",
+  "chain": 61999,
+  "sha256": "38fbdbea82238d6878887e0c0c4883f7a061f8c8af33d8dbab1635dcf0891d4b",
+  "transactions": {
+    "deploy": {
+      "hash": "0x7208363548d1095c5891af0d938ddd7cb14206c22c1bb642117e9e4dcada1607",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      },
+      "leaderOnly": false
+    },
+    "open": {
+      "hash": "0xb7b217d9be0134621c8f56ae9ca2c7987d90497f97492b5a17dd33e19cbc013c",
+      "functionName": "open_day",
+      "args": [
+        "day1",
+        250,
+        600,
+        60,
+        "The free transfer clock starts at the most recent paid boarding. Free rides never restart it. Transfers require a different route from the immediately preceding ride."
+      ],
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "leaderOnly": false
+    },
+    "board": {
+      "hash": "0x5b45848d25a8391b13f99a5b1c8b639c87b095ce8f4bb2df9d8fa0603e9a91fc",
+      "functionName": "board",
+      "args": [
+        "day1",
+        0,
+        "[[10,\"A\"],[70,\"B\"],[71,\"C\"],[80,\"C\"]]"
+      ],
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      },
+      "leaderOnly": false
+    }
+  },
+  "address": "0x8F9b46838b7551431e9affa0c10c84050F577145"
+}

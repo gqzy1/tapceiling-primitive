@@ -1,0 +1,13 @@
+{
+  "anchor": -1,
+  "cap": 600,
+  "fare": 250,
+  "notice": "The free transfer clock starts at the most recent paid boarding. Free rides never restart it. Transfers require a different route from the immediately preceding ride.",
+  "policy": {
+    "clock": "FIXED",
+    "routes": "CHANGE"
+  },
+  "spent": 0,
+  "trips": [],
+  "window": 60
+}

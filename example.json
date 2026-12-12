@@ -1,0 +1,4 @@
+{
+ "open":{"functionName":"open_day","args":["day1",250,600,60,"The free transfer clock starts at the most recent paid boarding. Free rides never restart it. Transfers require a different route from the immediately preceding ride."]},
+ "board":{"functionName":"board","args":["day1",0,"[[10,\"A\"],[70,\"B\"],[71,\"C\"],[80,\"C\"]]"]}
+}

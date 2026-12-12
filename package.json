@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"verify":"node verify.mjs","test":"python3 test.py"},"dependencies":{"genlayer-js":"2.2.1"}}
